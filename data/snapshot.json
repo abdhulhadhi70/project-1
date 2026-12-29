@@ -1,0 +1,256 @@
+{
+    "products": [
+        {
+            "id": "4d83bc80-73b5-45b8-8156-93645e771cc0",
+            "care": "100% linen. Machine wash cold.",
+            "code": "OF101",
+            "name": "Rust linen overshirt",
+            "price": 1899,
+            "stock": [
+                {
+                    "qty": 4,
+                    "size": "S"
+                },
+                {
+                    "qty": 7,
+                    "size": "M"
+                },
+                {
+                    "qty": 6,
+                    "size": "L"
+                },
+                {
+                    "qty": 2,
+                    "size": "XL"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/overshirt.webp"
+            ],
+            "category": "Shirts",
+            "was_price": 2399,
+            "created_at": "2026-12-29T12:55:34.681691+00:00",
+            "description": "Washed linen, worn open over a tee or buttoned up. One chest pocket."
+        },
+        {
+            "id": "1a195135-425a-4a82-9b18-b09abf818e88",
+            "care": "100% linen. Machine wash cold.",
+            "code": "OF102",
+            "name": "Sky linen shirt",
+            "price": 1499,
+            "stock": [
+                {
+                    "qty": 3,
+                    "size": "S"
+                },
+                {
+                    "qty": 8,
+                    "size": "M"
+                },
+                {
+                    "qty": 5,
+                    "size": "L"
+                },
+                {
+                    "qty": 0,
+                    "size": "XL"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/shirt.webp",
+                "/img/detail.webp"
+            ],
+            "category": "Shirts",
+            "was_price": null,
+            "created_at": "2026-12-29T12:54:34.681691+00:00",
+            "description": "A light linen shirt with a soft collar and buttoned cuffs."
+        },
+        {
+            "id": "0b272324-bd78-41b4-8e34-23f613a0c828",
+            "care": "100% cotton. Hand wash first time.",
+            "code": "OF103",
+            "name": "Olive band-collar kurta",
+            "price": 1699,
+            "stock": [
+                {
+                    "qty": 2,
+                    "size": "S"
+                },
+                {
+                    "qty": 5,
+                    "size": "M"
+                },
+                {
+                    "qty": 5,
+                    "size": "L"
+                },
+                {
+                    "qty": 3,
+                    "size": "XL"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/kurta.webp"
+            ],
+            "category": "Kurtas",
+            "was_price": null,
+            "created_at": "2026-12-29T12:53:34.681691+00:00",
+            "description": "Knee-length cotton kurta with a hidden button placket and side slits."
+        },
+        {
+            "id": "1aa23653-4621-4595-89bb-a2ad01d718a3",
+            "care": "98% cotton, 2% elastane.",
+            "code": "OF104",
+            "name": "Cream pleated trousers",
+            "price": 1799,
+            "stock": [
+                {
+                    "qty": 3,
+                    "size": "30"
+                },
+                {
+                    "qty": 6,
+                    "size": "32"
+                },
+                {
+                    "qty": 4,
+                    "size": "34"
+                },
+                {
+                    "qty": 1,
+                    "size": "36"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/trousers.webp"
+            ],
+            "category": "Trousers",
+            "was_price": null,
+            "created_at": "2026-12-29T12:52:34.681691+00:00",
+            "description": "High-waisted cotton trousers with a double pleat and a straight leg."
+        },
+        {
+            "id": "de986379-8a18-4c2f-ba0f-a0f0f58d2bfa",
+            "care": "Cotton knit. Dry flat.",
+            "code": "OF105",
+            "name": "Navy knit polo",
+            "price": 1299,
+            "stock": [
+                {
+                    "qty": 0,
+                    "size": "S"
+                },
+                {
+                    "qty": 4,
+                    "size": "M"
+                },
+                {
+                    "qty": 6,
+                    "size": "L"
+                },
+                {
+                    "qty": 4,
+                    "size": "XL"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/polo.webp"
+            ],
+            "category": "Shirts",
+            "was_price": 1599,
+            "created_at": "2026-12-29T12:51:34.681691+00:00",
+            "description": "Fine-knit polo with ribbed cuffs that hold their shape."
+        },
+        {
+            "id": "89e09db1-3c05-4f32-bcc2-d1686ca21372",
+            "care": "Wool blend. Dry clean only.",
+            "code": "OF106",
+            "name": "Charcoal soft blazer",
+            "price": 3999,
+            "stock": [
+                {
+                    "qty": 1,
+                    "size": "S"
+                },
+                {
+                    "qty": 3,
+                    "size": "M"
+                },
+                {
+                    "qty": 2,
+                    "size": "L"
+                },
+                {
+                    "qty": 1,
+                    "size": "XL"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/blazer.webp"
+            ],
+            "category": "Blazers",
+            "was_price": 4999,
+            "created_at": "2026-12-29T12:50:34.681691+00:00",
+            "description": "Unlined and unstructured, so it wears like a cardigan."
+        },
+        {
+            "id": "85a5f42d-fbd5-44da-8ba6-b52e7729d77a",
+            "care": "40 mm case. Quartz.",
+            "code": "OF107",
+            "name": "Steel bracelet watch",
+            "price": 3499,
+            "stock": [
+                {
+                    "qty": 5,
+                    "size": "One size"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/steel.webp"
+            ],
+            "category": "Watches",
+            "was_price": null,
+            "created_at": "2026-12-29T12:49:34.681691+00:00",
+            "description": "Blue dial, steel bracelet with a folding clasp."
+        },
+        {
+            "id": "9ad30d7c-ede3-4854-8b12-e291ba4c61ee",
+            "care": "38 mm case. Quartz.",
+            "code": "OF108",
+            "name": "Tan leather watch",
+            "price": 2499,
+            "stock": [
+                {
+                    "qty": 2,
+                    "size": "One size"
+                }
+            ],
+            "hidden": false,
+            "photos": [
+                "/img/tan.webp"
+            ],
+            "category": "Watches",
+            "was_price": 2999,
+            "created_at": "2026-12-29T12:48:34.681691+00:00",
+            "description": "Clean cream dial on a stitched tan leather strap."
+        }
+    ],
+    "settings": {
+        "intro": "The new season for men.",
+        "returns": "Send it back within 7 days, unworn, with its tags.",
+        "headline": "Linen shirts, easy trousers and a good watch.",
+        "whatsapp": "",
+        "free_over": 1499,
+        "instagram": "",
+        "test_mode": true,
+        "hero_photo": "/img/hero.webp",
+        "delivery_fee": 79
+    }
+}

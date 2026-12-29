@@ -1,12 +1,18 @@
-// Lets Cloudflare serve the static build in out/ if the project is set up
-// as a Worker ("npx wrangler deploy"). A Pages project ignores this file.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "project-1",
+  "main": "worker.js",
   "compatibility_date": "2026-10-01",
   "assets": {
     "directory": "./out",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
+  },
+  "triggers": { "crons": ["17 * * * *"] },
+  // Both are public by design; the database's own rules protect the data.
+  "vars": {
+    "SUPABASE_URL": "https://jwxctgjszncbrttzeszf.supabase.co",
+    "SUPABASE_KEY": "sb_publishable_j18DDaknw401HMQv3XFl7A_uPigxTa2"
   }
 }

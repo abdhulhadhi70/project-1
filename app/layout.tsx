@@ -1,35 +1,29 @@
 import type { Metadata, Viewport } from "next";
-import { Bodoni_Moda, Jost } from "next/font/google";
+import { Familjen_Grotesk } from "next/font/google";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
-import { LiveCatalogue } from "@/components/LiveCatalogue";
-import { site } from "@/data/site";
+import { Toast } from "@/components/Toast";
 import "./globals.css";
 
-// Bodoni for headlines (the fashion-magazine serif), Jost for everything else.
-const serif = Bodoni_Moda({ subsets: ["latin"], style: ["normal", "italic"], variable: "--font-display", display: "swap" });
-const sans = Jost({ subsets: ["latin"], variable: "--font-body", display: "swap" });
-
+const font = Familjen_Grotesk({ subsets: ["latin", "latin-ext"], variable: "--font", display: "swap" });
+const description = "Men's shirts, kurtas, trousers and watches. Choose your size and order on WhatsApp.";
 export const metadata: Metadata = {
-  title: { default: `${site.name} — ${site.descriptor}`, template: `%s · ${site.name}` },
-  description: site.description,
-  // A prototype full of invented shops should not be indexed as if it were real.
-  robots: { index: false, follow: false },
+  metadataBase: new URL("https://project-1.abdhulhadhi70.workers.dev"),
+  title: { default: "Outfitsing: men's clothing and watches", template: "%s, Outfitsing" },
+  description,
+  openGraph: { title: "Outfitsing", description, images: [{ url: "/share.jpg", width: 1200, height: 630 }], type: "website" },
 };
-
-export const viewport: Viewport = { themeColor: "#0c2620", width: "device-width", initialScale: 1, viewportFit: "cover" };
+export const viewport: Viewport = { themeColor: "#03292c" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${sans.variable}`}>
-      <body className="min-h-dvh bg-chalk antialiased">
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-50 focus:bg-ink focus:px-3 focus:py-2 focus:text-chalk">
-          Skip to content
-        </a>
-        <LiveCatalogue />
+    <html lang="en-IN" className={font.variable}>
+      <body>
+        <a className="skip" href="#main">Skip to content</a>
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <Toast />
       </body>
     </html>
   );

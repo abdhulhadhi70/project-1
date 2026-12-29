@@ -1,0 +1,7 @@
+/login /portal 302
+/admin /portal 302
+/admin/* /portal 302
+/dashboard /portal 302
+/dashboard/* /portal 302
+/account /portal 302
+/search /shop 302
